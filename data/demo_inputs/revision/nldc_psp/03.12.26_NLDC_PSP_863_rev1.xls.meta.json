@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-09T22:35:03+05:30",
+  "note": "SIMULATED re-issue for the correction demo: Punjab energy met 168.92 -> 168.43 MU, energy shortage 3.82 -> 4.31 MU (requirement unchanged)",
+  "publisher_created_at": "2026-12-04T16:48:00+05:30",
+  "publisher_modified_at": "2026-12-04T16:48:00+05:30",
+  "report_date": "2026-12-03",
+  "simulated": true,
+  "source": "nldc_psp",
+  "url": "simulated://03.12.26_NLDC_PSP_863.xls"
+}

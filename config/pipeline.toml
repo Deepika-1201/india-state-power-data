@@ -1,0 +1,42 @@
+# Pipeline configuration. Changing scope or rules here needs no code change.
+
+[scope]
+# Entity codes from powerdata/states.py. All three are Northern Region entities so the
+# independent regional report (NRLDC) overlaps every state-day.
+states = ["PB", "UP", "JK"]
+start_date = "2026-12-01"
+end_date = "2026-12-07"
+
+[sources]
+# First source with a usable (non-ERROR) record wins the gold value; the next one is the cross-check.
+priority = ["nldc_psp", "nrldc_psp"]
+
+[quality]
+cross_source_tolerance_mu = 0.05      # |NLDC - NRLDC| allowed before flagging
+identity_tolerance_mu = 0.02          # requirement vs consumption + shortage (rounding in reports)
+crossfoot_tolerance_pct = 1.0         # sum of entities vs reported region total
+day_over_day_change_pct = 25.0        # flag unusual swings in energy supplied
+
+[forecast]
+history_start = "2026-09-01"
+# Last delivery day with published IEX results (results for D are published on D-1 afternoon).
+history_end = "2026-12-10"
+backtest_days = 28
+# Models are refit every N days of the backtest (features still update daily); training never sees the test day.
+refit_every_days = 1
+# 1 thread keeps results bit-for-bit reproducible (multi-threaded sums reorder floats) and the laptop usable.
+max_threads = 1
+# Forecast is issued on D-1 at this IST time, before the IEX day-ahead bid window closes (12:00).
+issue_time_ist = "11:30"
+price_cap_rs_mwh = 10000
+
+[forecast.weather_locations]
+# Major demand and solar centres (lat, lon); equal weights.
+Delhi = [28.61, 77.21]
+Mumbai = [19.08, 72.88]
+Chennai = [13.08, 80.27]
+Kolkata = [22.57, 88.36]
+Lucknow = [26.85, 80.95]
+Jaipur = [26.91, 75.79]
+Ahmedabad = [23.02, 72.57]
+Bengaluru = [12.97, 77.59]

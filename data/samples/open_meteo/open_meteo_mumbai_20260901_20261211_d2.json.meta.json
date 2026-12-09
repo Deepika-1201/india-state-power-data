@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-09T22:53:11+05:30",
+  "latitude": 19.08,
+  "location": "Mumbai",
+  "longitude": 72.88,
+  "period_end": "2026-12-11",
+  "period_start": "2026-09-01",
+  "source": "open_meteo",
+  "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=19.08&longitude=72.88&hourly=temperature_2m_previous_day2%2Cshortwave_radiation_previous_day2%2Ccloud_cover_previous_day2%2Cwind_speed_100m_previous_day2&start_date=2026-09-01&end_date=2026-12-11&timezone=Asia%2FKolkata"
+}

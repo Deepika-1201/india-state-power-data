@@ -1,0 +1,31 @@
+{
+  "fetched_at": "2026-12-09T22:40:28+05:30",
+  "publisher_created_at": "2026-10-30T09:49:00+05:30",
+  "publisher_modified_at": "2026-10-30T09:49:00+05:30",
+  "publisher_record": {
+    "CreatedBy": "nldc-croom1",
+    "CreatedOn": "30-10-2026 09:49",
+    "ExternalUrl": "",
+    "Field1": "30-10-2026",
+    "Field2": "2026-10-30",
+    "FilePath": "files/grdw/2026/10/29.10.26_NLDC_PSP_621.xls",
+    "FileType": "DAILY_PSP_REPORT",
+    "Id": 49151,
+    "MimeType": "application/vnd.ms-excel",
+    "ModifiedBy": "nldc-croom1",
+    "ModifiedOn": "30-10-2026 09:49",
+    "Name_": "DAILY_PSP_REPORT",
+    "ParentCode": "",
+    "PeriodMonth": "10",
+    "PeriodYear": "2026-27",
+    "SeqNum": 1,
+    "ShowNewFlag": "1",
+    "SizeInKb": 358,
+    "Source_": "grdw",
+    "Title_": "29.10.26_NLDC_PSP",
+    "Title_hi": "29.10.26_NLDC_PSP"
+  },
+  "report_date": "2026-10-29",
+  "source": "nldc_psp",
+  "url": "https://webcdn.grid-india.in/files/grdw/2026/10/29.10.26_NLDC_PSP_621.xls"
+}

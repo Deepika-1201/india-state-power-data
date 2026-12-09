@@ -1,0 +1,7 @@
+{
+  "fetched_at": "2026-12-09T22:39:35+05:30",
+  "period_end": "2026-11-30",
+  "period_start": "2026-11-01",
+  "source": "iex_dam",
+  "url": "https://www.iexindia.com/market-data/day-ahead-market/market-snapshot?interval=ONE_FOURTH_HOUR&dp=SELECT_RANGE&showGraph=false&fromDate=01-11-2026&toDate=30-11-2026"
+}
