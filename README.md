@@ -37,7 +37,7 @@ Generated reports: [analysis](reports/analysis.md), [pipeline demonstration](rep
 
 ## Quick start (offline, from the included samples)
 
-Requires Python 3.11+ and `make` (macOS/Linux).
+Requires Python 3.11+ and `make` (macOS/Linux). If `python3` is older, use `make setup PYTHON=python3.11`.
 
 ```bash
 make setup      # .venv + pinned dependencies

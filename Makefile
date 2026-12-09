@@ -1,10 +1,14 @@
+PYTHON ?= python3
 PY := .venv/bin/python
 RUN := PYTHONPATH=src $(PY) -m powerdata
 
 .PHONY: setup fetch run status demo analyze forecast test all clean
 
-setup:            ## create the virtualenv and install pinned dependencies
-	python3 -m venv .venv
+setup:            ## create the virtualenv and install pinned dependencies (needs Python 3.11+)
+	@$(PYTHON) -c 'import sys; sys.exit(sys.version_info < (3, 11))' || \
+		(echo "Python 3.11+ required; try: make setup PYTHON=python3.11" && exit 1)
+	$(PYTHON) -m venv .venv
+	$(PY) -m pip install -q --upgrade pip
 	$(PY) -m pip install -r requirements.txt
 
 fetch:            ## optional: download fresh raw files from the live websites into data/samples
