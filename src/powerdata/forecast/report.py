@@ -153,7 +153,6 @@ def _run(warehouse_dir: Path, cfg: Config) -> Path:
     forecast, used_set = next_day(frame, target, cfg)
     forecast.to_csv(REPORTS_DIR / f"mcp_forecast_{target}.csv", index=False)
 
-    naive = scores.set_index("model")["MAE (Rs/MWh)"]
     steps_table = paired_steps(pred)
     daily_avg = forecast["p50"].mean()
     lines = [
